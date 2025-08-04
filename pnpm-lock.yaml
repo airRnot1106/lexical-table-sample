@@ -14,6 +14,9 @@ importers:
       '@lexical/react':
         specifier: 0.13.1
         version: 0.13.1(lexical@0.13.1)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(yjs@13.6.27)
+      '@lexical/table':
+        specifier: 0.13.1
+        version: 0.13.1(lexical@0.13.1)
       lexical:
         specifier: 0.13.1
         version: 0.13.1
