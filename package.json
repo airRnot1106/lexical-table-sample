@@ -9,6 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@lexical/plain-text": "0.13.1",
+    "@lexical/react": "0.13.1",
+    "lexical": "0.13.1",
     "next": "15.4.5",
     "react": "19.1.0",
     "react-dom": "19.1.0"
